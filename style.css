@@ -15,9 +15,13 @@ background:url("./green-leafy-tree-rain-beautiful-stands-under-heavy-shower-3777
 
 
 
-h1{
-    color: #f5eeeefd;
+.container h1{
+    text-align:center;
+    color:#fff;
+    margin-bottom:20px;
+    font-size:45px;
 }
+
 
 .container{
 width:100%;
@@ -25,10 +29,11 @@ max-width:420px;
 }
 
 .search{
-display:flex;
-gap:10px;
-margin-bottom:20px;
+    display:flex;
+    gap:10px;
+    margin:0 20px;
 }
+
 
 input{
 flex:1;
@@ -58,8 +63,10 @@ background:#444;
   border:1px solid rgba(255,255,255,.2);
   border-radius:20px;
   padding:30px;
+    margin:20px;
   color:#fff;
   box-shadow:0 10px 30px rgba(0,0,0,.3);
+  
 }
 
 #icon{
